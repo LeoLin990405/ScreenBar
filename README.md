@@ -272,7 +272,7 @@ If ScreenBar is useful to you, consider leaving a ⭐ — it helps others find t
 
 ## 📄 License & attribution
 
-ScreenBar is released under the [MIT License](LICENSE), © 2026 Leo Lin. The repository has no `NOTICE`
+ScreenBar is released under the [MITNC-1.0 (`LicenseRef-MITNC-1.0`)](LICENSE), © 2026 Leo Lin. The repository has no `NOTICE`
 file and vendors no third-party source. The external tools it calls are separate programs, not
 redistributed here: BetterDisplay (`betterdisplaycli`), Tailscale, macOS Screen Sharing, Jump Desktop,
 `ssh`, `netstat`, `nc`, and `osascript`.
